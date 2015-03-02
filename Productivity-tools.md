@@ -12,3 +12,10 @@
 * Time management
  * Pomodoro
 * Jenkins/testing/building
+
+MacOSX productivity tools:
+
+* Flycut
+* Spectacel
+* "The tool by Pavel" (shows which keyboard shortcut was pressed e.g. during presentations)
+* Seil/Karabiner
