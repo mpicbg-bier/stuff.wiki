@@ -16,6 +16,6 @@
 MacOSX productivity tools:
 
 * Flycut
-* Spectacel
+* Spectacle
 * "The tool by Pavel" (shows which keyboard shortcut was pressed e.g. during presentations)
 * Seil/Karabiner
